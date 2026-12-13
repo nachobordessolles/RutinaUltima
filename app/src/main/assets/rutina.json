@@ -29,7 +29,7 @@
         "s": "3",
         "r": "12-15 por lado",
         "d": "30 s",
-        "t": "Banda suave anclada a la altura del codo; de pie de costado al anclaje, agarrando la banda con una sola mano; codo pegado al costado del cuerpo y doblado a 90 grados (podes poner una toalla enrollada entre el codo y el cuerpo); rotar el antebrazo hacia afuera sin separar el codo ni girar el tronco (el rango es corto y el brazo no se extiende); pausa de 1 segundo afuera y volver en 3 segundos contando uno, dos, tres, frenando la banda. Activa el manguito rotador, que estabiliza el hombro al colgarte y tirar. Dolor 3/10 o menos",
+        "t": "Banda suave anclada a la altura del codo; de pie de costado al anclaje, agarrando la banda con una sola mano; codo pegado al costado del cuerpo y doblado a 90 grados (podes poner una toalla enrollada entre el codo y el cuerpo); rotar el antebrazo hacia afuera sin separar el codo ni girar el tronco (el rango es corto y el brazo no se extiende); pausa de 1 segundo afuera y volver en 3 segundos contando uno, dos, tres, frenando la banda. Activa el manguito rotador, que estabiliza el hombro al colgarte y tirar. Dolor 3/10 o menos. Bajada lenta de 3 segundos",
         "e": [
          "Separar el codo del cuerpo",
          "Girar el tronco para ayudarte",
@@ -37,8 +37,7 @@
          "Volver rapido sin frenar la banda",
          "Encoger el hombro hacia la oreja"
         ],
-        "resp": "Exhalar al rotar hacia afuera; inhalar al volver controlado en 3 segundos",
-        "isNew": true
+        "resp": "Exhalar al rotar hacia afuera; inhalar al volver controlado en 3 segundos"
        },
        {
         "n": "Colgado activo",
@@ -73,14 +72,14 @@
         "s": "2-3",
         "r": "10-15 s",
         "d": "30 s",
-        "t": "De pie frente a la pared, a un brazo de distancia, con las palmas apoyadas a la altura de los hombros y los brazos casi rectos; empujar la pared como si quisieras alejarla, separando las escapulas de la espalda y redondeando un poco la parte alta de la espalda; sin encoger los hombros hacia las orejas; cuerpo firme, sin dejar caer la cintura ni arquear la lumbar; sostener y soltar. Si pellizca adelante del hombro, bajar las manos o empujar con menos fuerza",
+        "t": "De frente a la pared, antebrazos o manos apoyados a la altura del pecho; empujar la pared separando los omoplatos (espalda ligeramente redondeada hacia arriba) y sostener sin mover el tronco; hombros lejos de las orejas. Activa el serrato, que estabiliza la escapula al colgarte y empujar",
         "e": [
-         "Encoger los hombros hacia las orejas",
+         "Encoger los hombros",
+         "Hundir el pecho hacia la pared",
          "Arquear la lumbar",
-         "Dejar caer la cintura",
-         "Empujar tan fuerte que pellizca el hombro"
+         "Contener el aire"
         ],
-        "resp": "Respiracion lenta y continua; exhalar al empujar la pared; no retener aire",
+        "resp": "Respiracion lenta y continua mientras sostenes; exhalar al empujar la pared",
         "isNew": true
        }
       ]
@@ -93,14 +92,15 @@
         "s": "4",
         "r": "4-6",
         "d": "2-3 min",
-        "t": "SIN lastre por ahora (por el hombro). Agarre supino al ancho de hombros; arrancar cada repeticion con los omoplatos activos (hombros lejos de las orejas), sin colgarte pasivo; recorrido parcial: bajar solo hasta unos 90 grados de codo; subir llevando el pecho hacia la barra con los codos hacia abajo; sin balanceo. Parar antes del dolor: tope 3/10, y que al dia siguiente el hombro no este peor. Antes de las series de trabajo, 1 serie de aproximacion de 3 repeticiones para probar el hombro. Anotar el dolor de 0 a 10 antes y despues. Ampliar el recorrido 5-10 grados cada 1-2 semanas solo si no duele; volver a probar el lastre recien con 2 semanas seguidas sin dolor. Si pasa de 3/10, cortar las dominadas y seguir con el remo. TENS a la noche, no antes de las dominadas",
+        "t": "Agarre supino al ancho de hombros; arrancar cada repeticion con los omoplatos activos (hombros lejos de las orejas); subir llevando el pecho hacia la barra con los codos hacia abajo; bajar controlado solo hasta unos 90 grados de codo, sin colgarte pasivo; sin balanceo. Cortar la serie si el dolor pasa de 3/10. Ampliar el recorrido 5-10 grados recien con 2 semanas seguidas de dolor 0-2/10. El lastre vuelve mucho despues, cuando el rango completo este tranquilo",
         "e": [
          "Balanceo",
+         "Media rep",
+         "Usar impulso",
          "Colgarte pasivo abajo",
-         "Bajar mas de lo que tolera el hombro",
-         "Usar impulso"
+         "Seguir con dolor mayor a 3/10"
         ],
-        "resp": "Inhalar al bajar controlado; exhalar fuerte al tirar hacia la barra",
+        "resp": "Inhalar al bajar (brazos casi extendidos); exhalar fuerte al tirar hacia la barra",
         "isProgress": true
        },
        {
@@ -221,45 +221,47 @@
       "lbl": "BLOQUE PRINCIPAL",
       "exs": [
        {
-        "n": "Shrimp squat asistido (con barra)",
+        "n": "Shrimp squat (sin barra ni apoyo)",
         "s": "3",
         "r": "8-10 por lado",
         "d": "90 s",
-        "t": "De pie; doblar una pierna atras agarrando el pie con la mano del mismo lado; usar la barra para asistencia; bajar controlado hasta que la rodilla trasera casi toca el piso; subir empujando con el talon de la pierna de apoyo",
+        "t": "De pie; doblar una pierna atras agarrando el pie con la mano del mismo lado, el otro brazo adelante como contrapeso; bajar controlado usando un tope bajo la rodilla de atras (cojin) y subir empujando con el talon de la pierna de apoyo. Achicar el cojin 2-3 cm cuando salgan 3 series de 8. Si perdes el equilibrio o molesta la rodilla, volver a apoyar los dedos en la barra. El chaleco lastrado, recien cuando salga completo sin apoyo",
         "e": [
          "Caer de golpe",
          "Rodilla de apoyo que colapsa",
-         "No usar asistencia al inicio",
          "Tronco muy inclinado",
-         "Perder el balance"
+         "Perder el balance",
+         "Rebotar en el cojin"
         ],
         "resp": "Inhalar antes de bajar (bracing abdominal); exhalar al subir pasando el punto mas dificil",
         "isProgress": true
        },
        {
-        "n": "Peso muerto rumano a una pierna con KB 10 kg",
+        "n": "Peso muerto rumano a una pierna con KB 10 kg (sin apoyo)",
         "s": "3",
         "r": "8-10 por lado",
         "d": "90 s",
-        "t": "KB de 10 kg en la mano opuesta a la pierna de apoyo; rodilla de apoyo levemente flexionada; llevar la cadera atras y el torso hacia adelante en bloque, con la pierna libre extendida atras; espalda neutra; bajar hasta sentir tension en isquios y volver apretando gluteo. Una mano libre puede tocar una pared o la barra si perdes el equilibrio. Si aparece molestia en la lumbar, cortar la serie",
+        "t": "KB de 10 kg en la mano opuesta a la pierna de apoyo; sin apoyar la mano libre; rodilla de apoyo levemente flexionada; llevar la cadera atras y el torso hacia adelante en bloque, con la pierna libre extendida atras; espalda neutra; bajar solo hasta donde la espalda siga recta y volver apretando gluteo. Si la lumbar molesta, volver a hacerlo sin peso",
         "e": [
          "Redondear la espalda",
          "Abrir la cadera hacia el costado",
          "Doblar demasiado la rodilla de apoyo (se vuelve sentadilla)",
-         "Perder el equilibrio por ir rapido"
+         "Perder el equilibrio por ir rapido",
+         "Seguir si molesta la lumbar"
         ],
         "resp": "Inhalar antes de bajar; exhalar al volver a la posicion erguida apretando gluteos",
-        "isNew": true
+        "isProgress": true
        },
        {
-        "n": "Nordic curl band",
+        "n": "Nordic curl con banda",
         "s": "3",
         "r": "10-12",
         "d": "90 s",
-        "t": "De rodillas con pies fijos; bajar lentamente controlando con isquiotibiales",
+        "t": "De rodillas con los pies fijos y la banda ayudando; mantener la linea rodillas-cabeza con los gluteos apretados; bajar lento controlando con isquiotibiales; si la cadera se quiebra, acortar el recorrido. Progresion: banda mas fina, luego excentrica sin banda 3 x 5-6, luego menos ayuda de manos y por ultimo Nordic completo",
         "e": [
          "Caida rapida sin control",
-         "Arquear lumbar"
+         "Arquear lumbar",
+         "Quebrar la cadera"
         ],
         "resp": "Inhalar al inicio (posicion erguida); exhalar lentamente durante toda la bajada controlada",
         "isProgress": true
@@ -274,7 +276,7 @@
         "s": "3",
         "r": "12-15 por lado",
         "d": "60 s",
-        "t": "Punta del pie apoyada en un escalon con el talon en el aire; KB de 24 kg en la mano del mismo lado; mano libre en la pared o la barra; bajar el talon por debajo del escalon y subir hasta quedar en puntas; pausa de 1 segundo arriba. Trabaja pantorrilla",
+        "t": "Punta del pie apoyada en un escalon con el talon en el aire; KB de 24 kg colgando adelante con las dos manos o en la mano del lado que trabaja (no en goblet); apoyo suave de dedos en la pared; bajar el talon por debajo del escalon y subir hasta quedar en puntas; pausa de 1 segundo arriba. Trabaja pantorrilla",
         "e": [
          "Rebotar abajo",
          "Rango corto",
@@ -303,14 +305,14 @@
       ]
      },
      {
-      "lbl": "HOMBRO (5 min)",
+      "lbl": "HOMBRO (5 MIN)",
       "exs": [
        {
         "n": "Rotacion externa con banda",
         "s": "2",
         "r": "12 por lado",
         "d": "30 s",
-        "t": "Igual que el lunes: banda suave anclada a la altura del codo; una sola mano; codo pegado al cuerpo y doblado a 90 grados (toalla enrollada si queres); rotar el antebrazo hacia afuera sin separar el codo ni girar el tronco; pausa de 1 segundo y volver en 3 segundos frenando la banda. Dolor 3/10 o menos",
+        "t": "Banda suave anclada a la altura del codo; de pie de costado al anclaje, agarrando la banda con una sola mano; codo pegado al costado del cuerpo y doblado a 90 grados (podes poner una toalla enrollada entre el codo y el cuerpo); rotar el antebrazo hacia afuera sin separar el codo ni girar el tronco (el rango es corto y el brazo no se extiende); pausa de 1 segundo afuera y volver en 3 segundos contando uno, dos, tres, frenando la banda. Activa el manguito rotador, que estabiliza el hombro al colgarte y tirar. Dolor 3/10 o menos",
         "e": [
          "Separar el codo del cuerpo",
          "Girar el tronco para ayudarte",
@@ -319,21 +321,20 @@
          "Encoger el hombro hacia la oreja"
         ],
         "resp": "Exhalar al rotar hacia afuera; inhalar al volver controlado en 3 segundos",
-        "isNew": true
+        "isNew": false
        },
        {
         "n": "Estiramiento de pectoral en marco de puerta",
         "s": "2",
         "r": "30 s por lado",
         "d": "30 s",
-        "t": "Parado en el marco de una puerta, con el antebrazo apoyado en el marco y el codo doblado a 90 grados a la altura del hombro; dar un paso suave hacia adelante hasta sentir tension en el pecho, no en la parte delantera del hombro; tension suave, nunca dolor; si tira adelante del hombro, bajar el brazo. Contrarresta las horas sentado con los hombros hacia adelante",
+        "t": "Antebrazo apoyado en el marco con el codo a 90 grados y por debajo de la altura del hombro; dar un paso al frente hasta sentir estiramiento suave en el pecho; sin dolor en el frente del hombro",
         "e": [
-         "Forzar hasta que duela",
-         "Sentir el tiron adelante del hombro",
+         "Subir el codo por encima del hombro",
          "Arquear la lumbar",
-         "Encoger el hombro"
+         "Forzar hasta que duela"
         ],
-        "resp": "Respiracion lenta y profunda; exhalar al entrar en el estiramiento; no retener aire",
+        "resp": "Respiracion lenta; exhalar al profundizar el estiramiento",
         "isNew": true
        }
       ]
@@ -341,26 +342,40 @@
     ]
    },
    {
-    "title": "Dia 3 - Hombro",
-    "sub": "Miercoles - Rehabilitacion corta (10 min)",
+    "title": "Rehab A - Miercoles",
+    "sub": "Miercoles - Caminata y rehab de hombro suave (10 min)",
     "sections": [
      {
-      "lbl": "HOMBRO (10 min)",
+      "lbl": "REHAB DE HOMBRO A",
       "exs": [
        {
-        "n": "Rotacion externa con banda",
-        "s": "2",
-        "r": "12 por lado",
-        "d": "30 s",
-        "t": "Igual que el lunes: banda suave anclada a la altura del codo; una sola mano; codo pegado al cuerpo y doblado a 90 grados (toalla enrollada si queres); rotar el antebrazo hacia afuera sin separar el codo ni girar el tronco; pausa de 1 segundo y volver en 3 segundos frenando la banda. Dolor 3/10 o menos",
+        "n": "Isometrico de rotacion externa contra el marco",
+        "s": "4-5",
+        "r": "30-45 s por lado",
+        "d": "1 min",
+        "t": "Parado junto a un marco de puerta; codo pegado al cuerpo a 90 grados; dorso de la mano contra el marco; empujar hacia afuera sin que se mueva el brazo. Fuerza de ~50% al principio, subir a ~70% si no molesta. Dolor maximo 3/10 y no peor al dia siguiente",
         "e": [
          "Separar el codo del cuerpo",
-         "Girar el tronco para ayudarte",
-         "Usar una banda tan fuerte que sale con impulso",
-         "Volver rapido sin frenar la banda",
-         "Encoger el hombro hacia la oreja"
+         "Girar el tronco",
+         "Empujar al maximo desde el inicio",
+         "Contener el aire"
         ],
-        "resp": "Exhalar al rotar hacia afuera; inhalar al volver controlado en 3 segundos",
+        "resp": "Respiracion lenta y continua durante todo el sostenido; no retener aire",
+        "isNew": true
+       },
+       {
+        "n": "Isometrico de abduccion contra la pared",
+        "s": "3-4",
+        "r": "30 s por lado",
+        "d": "1 min",
+        "t": "De costado a la pared, codo a 90 grados pegado al cuerpo; empujar el codo hacia la pared sin mover el tronco; misma intensidad que el isometrico de rotacion (50-70%)",
+        "e": [
+         "Inclinar el cuerpo hacia la pared",
+         "Encoger el hombro",
+         "Empujar al maximo",
+         "Contener el aire"
+        ],
+        "resp": "Respiracion lenta y continua; no retener aire",
         "isNew": true
        },
        {
@@ -368,29 +383,14 @@
         "s": "2",
         "r": "10-15 s",
         "d": "30 s",
-        "t": "De pie frente a la pared, a un brazo de distancia, con las palmas apoyadas a la altura de los hombros y los brazos casi rectos; empujar la pared como si quisieras alejarla, separando las escapulas de la espalda y redondeando un poco la parte alta de la espalda; sin encoger los hombros hacia las orejas; cuerpo firme, sin dejar caer la cintura ni arquear la lumbar; sostener y soltar. Si pellizca adelante del hombro, bajar las manos o empujar con menos fuerza",
+        "t": "De frente a la pared, antebrazos o manos apoyados a la altura del pecho; empujar la pared separando los omoplatos (espalda ligeramente redondeada hacia arriba) y sostener sin mover el tronco; hombros lejos de las orejas. Activa el serrato, que estabiliza la escapula al colgarte y empujar",
         "e": [
-         "Encoger los hombros hacia las orejas",
+         "Encoger los hombros",
+         "Hundir el pecho hacia la pared",
          "Arquear la lumbar",
-         "Dejar caer la cintura",
-         "Empujar tan fuerte que pellizca el hombro"
+         "Contener el aire"
         ],
-        "resp": "Respiracion lenta y continua; exhalar al empujar la pared; no retener aire",
-        "isNew": true
-       },
-       {
-        "n": "Y-T-W boca abajo en banco (sin peso)",
-        "s": "2",
-        "r": "8 de cada letra",
-        "d": "45 s",
-        "t": "Acostado boca abajo en el banco con la frente apoyada y los brazos colgando; sin peso; subir los brazos en Y (arriba y adelante), despues en T (a los costados) y despues en W (codos doblados, juntando las escapulas); lento, pausa de 1 segundo arriba; el movimiento sale de las escapulas, sin arquear la lumbar ni encoger los hombros. Dolor 3/10 o menos",
-        "e": [
-         "Arquear la lumbar",
-         "Encoger los hombros hacia las orejas",
-         "Usar impulso",
-         "Agregar peso antes de tiempo"
-        ],
-        "resp": "Exhalar al subir los brazos; inhalar al bajar controlado",
+        "resp": "Respiracion lenta y continua mientras sostenes; exhalar al empujar la pared",
         "isNew": true
        },
        {
@@ -398,14 +398,13 @@
         "s": "2",
         "r": "30 s por lado",
         "d": "30 s",
-        "t": "Parado en el marco de una puerta, con el antebrazo apoyado en el marco y el codo doblado a 90 grados a la altura del hombro; dar un paso suave hacia adelante hasta sentir tension en el pecho, no en la parte delantera del hombro; tension suave, nunca dolor; si tira adelante del hombro, bajar el brazo. Contrarresta las horas sentado con los hombros hacia adelante",
+        "t": "Antebrazo apoyado en el marco con el codo a 90 grados y por debajo de la altura del hombro; dar un paso al frente hasta sentir estiramiento suave en el pecho; sin dolor en el frente del hombro",
         "e": [
-         "Forzar hasta que duela",
-         "Sentir el tiron adelante del hombro",
+         "Subir el codo por encima del hombro",
          "Arquear la lumbar",
-         "Encoger el hombro"
+         "Forzar hasta que duela"
         ],
-        "resp": "Respiracion lenta y profunda; exhalar al entrar en el estiramiento; no retener aire",
+        "resp": "Respiracion lenta; exhalar al profundizar el estiramiento",
         "isNew": true
        }
       ]
@@ -413,7 +412,7 @@
     ]
    },
    {
-    "title": "Dia 4 - Empuje",
+    "title": "Dia 3 - Empuje",
     "sub": "Jueves - Dips, press a una mano y deltoides medio",
     "sections": [
      {
@@ -481,13 +480,14 @@
         "s": "4",
         "r": "8-10",
         "d": "2 min",
-        "t": "Lastre de 6 kg en cinturon (o mochila); cuerpo vertical; codos pegados al cuerpo; bajar hasta 90 grados, sin pasarte para cuidar el hombro; bajada lenta de 3 segundos; subida controlada sin bloquear los codos arriba. No subir el lastre estas semanas. Si el hombro molesta o amanece peor al dia siguiente, bajar una serie, bajar el lastre o volver a dips sin peso",
+        "t": "Lastre de 6 kg en cinturon (o mochila); cuerpo vertical; hombros abajo y atras; codos cerca del cuerpo; bajar hasta 90 grados, sin pasarte para cuidar el hombro; bajada lenta de 3 segundos; subida controlada sin bloquear los codos arriba. El lastre no sube por ahora. Si el hombro molesta, bajar el lastre o volver a dips sin peso",
         "e": [
          "Inclinarse hacia adelante",
          "Abrir codos",
          "Media rep",
          "Bajar mas de 90 grados",
-         "Balancear el lastre"
+         "Balancear el lastre",
+         "Encoger hombros"
         ],
         "resp": "Inhalar en la bajada controlada; exhalar fuerte al empujar hacia arriba",
         "isProgress": true
@@ -561,14 +561,14 @@
       ]
      },
      {
-      "lbl": "HOMBRO (5 min)",
+      "lbl": "HOMBRO (5 MIN)",
       "exs": [
        {
         "n": "Rotacion externa con banda",
         "s": "2",
         "r": "12 por lado",
         "d": "30 s",
-        "t": "Igual que el lunes: banda suave anclada a la altura del codo; una sola mano; codo pegado al cuerpo y doblado a 90 grados (toalla enrollada si queres); rotar el antebrazo hacia afuera sin separar el codo ni girar el tronco; pausa de 1 segundo y volver en 3 segundos frenando la banda. Dolor 3/10 o menos",
+        "t": "Banda suave anclada a la altura del codo; de pie de costado al anclaje, agarrando la banda con una sola mano; codo pegado al costado del cuerpo y doblado a 90 grados (podes poner una toalla enrollada entre el codo y el cuerpo); rotar el antebrazo hacia afuera sin separar el codo ni girar el tronco (el rango es corto y el brazo no se extiende); pausa de 1 segundo afuera y volver en 3 segundos contando uno, dos, tres, frenando la banda. Activa el manguito rotador, que estabiliza el hombro al colgarte y tirar. Dolor 3/10 o menos",
         "e": [
          "Separar el codo del cuerpo",
          "Girar el tronco para ayudarte",
@@ -577,21 +577,20 @@
          "Encoger el hombro hacia la oreja"
         ],
         "resp": "Exhalar al rotar hacia afuera; inhalar al volver controlado en 3 segundos",
-        "isNew": true
+        "isNew": false
        },
        {
         "n": "Estiramiento de pectoral en marco de puerta",
         "s": "2",
         "r": "30 s por lado",
         "d": "30 s",
-        "t": "Parado en el marco de una puerta, con el antebrazo apoyado en el marco y el codo doblado a 90 grados a la altura del hombro; dar un paso suave hacia adelante hasta sentir tension en el pecho, no en la parte delantera del hombro; tension suave, nunca dolor; si tira adelante del hombro, bajar el brazo. Contrarresta las horas sentado con los hombros hacia adelante",
+        "t": "Antebrazo apoyado en el marco con el codo a 90 grados y por debajo de la altura del hombro; dar un paso al frente hasta sentir estiramiento suave en el pecho; sin dolor en el frente del hombro",
         "e": [
-         "Forzar hasta que duela",
-         "Sentir el tiron adelante del hombro",
+         "Subir el codo por encima del hombro",
          "Arquear la lumbar",
-         "Encoger el hombro"
+         "Forzar hasta que duela"
         ],
-        "resp": "Respiracion lenta y profunda; exhalar al entrar en el estiramiento; no retener aire",
+        "resp": "Respiracion lenta; exhalar al profundizar el estiramiento",
         "isNew": true
        }
       ]
@@ -599,8 +598,8 @@
     ]
    },
    {
-    "title": "Dia 5 - Comodin",
-    "sub": "Viernes - Rehabilitacion de hombro, core suave y movilidad",
+    "title": "Dia 4 - Comodin",
+    "sub": "Viernes - Rehab de hombro, core suave y movilidad",
     "sections": [
      {
       "lbl": "CALENTAMIENTO",
@@ -646,7 +645,7 @@
         "s": "2",
         "r": "30 s",
         "d": "30 s",
-        "t": "De pie; bajar lentamente con manos al piso o tobillos; rodillas casi rectas; relajar isquiotibiales; clave para el L-sit completo",
+        "t": "De pie; bajar lentamente con manos al piso o tobillos; rodillas casi rectas; relajar isquiotibiales",
         "e": [
          "Forzar el rango",
          "Rebotar",
@@ -657,7 +656,7 @@
       ]
      },
      {
-      "lbl": "REHABILITACION DE HOMBRO (10-15 min)",
+      "lbl": "REHAB DE HOMBRO (10-15 MIN)",
       "exs": [
        {
         "n": "Rotacion externa con banda",
@@ -673,21 +672,21 @@
          "Encoger el hombro hacia la oreja"
         ],
         "resp": "Exhalar al rotar hacia afuera; inhalar al volver controlado en 3 segundos",
-        "isNew": true
+        "isNew": false
        },
        {
         "n": "Serrato contra la pared (estatico)",
         "s": "2-3",
         "r": "10-15 s",
         "d": "30 s",
-        "t": "De pie frente a la pared, a un brazo de distancia, con las palmas apoyadas a la altura de los hombros y los brazos casi rectos; empujar la pared como si quisieras alejarla, separando las escapulas de la espalda y redondeando un poco la parte alta de la espalda; sin encoger los hombros hacia las orejas; cuerpo firme, sin dejar caer la cintura ni arquear la lumbar; sostener y soltar. Si pellizca adelante del hombro, bajar las manos o empujar con menos fuerza",
+        "t": "De frente a la pared, antebrazos o manos apoyados a la altura del pecho; empujar la pared separando los omoplatos (espalda ligeramente redondeada hacia arriba) y sostener sin mover el tronco; hombros lejos de las orejas. Activa el serrato, que estabiliza la escapula al colgarte y empujar",
         "e": [
-         "Encoger los hombros hacia las orejas",
+         "Encoger los hombros",
+         "Hundir el pecho hacia la pared",
          "Arquear la lumbar",
-         "Dejar caer la cintura",
-         "Empujar tan fuerte que pellizca el hombro"
+         "Contener el aire"
         ],
-        "resp": "Respiracion lenta y continua; exhalar al empujar la pared; no retener aire",
+        "resp": "Respiracion lenta y continua mientras sostenes; exhalar al empujar la pared",
         "isNew": true
        },
        {
@@ -695,12 +694,12 @@
         "s": "2",
         "r": "8 de cada letra",
         "d": "45 s",
-        "t": "Acostado boca abajo en el banco con la frente apoyada y los brazos colgando; sin peso; subir los brazos en Y (arriba y adelante), despues en T (a los costados) y despues en W (codos doblados, juntando las escapulas); lento, pausa de 1 segundo arriba; el movimiento sale de las escapulas, sin arquear la lumbar ni encoger los hombros. Dolor 3/10 o menos",
+        "t": "Boca abajo en el banco con la frente apoyada; brazos en Y, luego en T, luego en W; subir los brazos juntando los omoplatos hacia abajo y atras, sin peso; pausa de 1 segundo arriba y bajar lento; nada por encima de la altura del hombro si pincha",
         "e": [
+         "Subir los hombros hacia las orejas",
          "Arquear la lumbar",
-         "Encoger los hombros hacia las orejas",
          "Usar impulso",
-         "Agregar peso antes de tiempo"
+         "Levantar el cuello"
         ],
         "resp": "Exhalar al subir los brazos; inhalar al bajar controlado",
         "isNew": true
@@ -710,14 +709,13 @@
         "s": "3",
         "r": "10-20 s",
         "d": "45 s",
-        "t": "Agarrado a la barra con los pies apoyados en el piso o en un banco para sacar peso; los brazos quedan casi rectos; escapulas abajo y atras, hombros lejos de las orejas; sostener sin encorvar y sin balancearte. Es el gesto de arranque de la dominada con poca carga. Dolor 3/10 o menos",
+        "t": "Agarrado a la barra con los pies apoyados en el piso o en un banco para descargar parte del peso; omoplatos abajo y atras; codos apenas flexionados; sin encorvar",
         "e": [
-         "Relajar las escapulas y colgarte pasivo",
+         "Relajar escapulas",
          "Encorvar hombros",
-         "Balancearte",
-         "Apnea sostenida"
+         "Cargar todo el peso si molesta"
         ],
-        "resp": "Respiracion diafragmatica constante; no retener aire; exhalar al activar las escapulas hacia abajo",
+        "resp": "Respiracion diafragmatica constante; no retener aire; exhalar al activar escapulas hacia abajo",
         "isNew": true
        },
        {
@@ -725,14 +723,13 @@
         "s": "2",
         "r": "30 s por lado",
         "d": "30 s",
-        "t": "Parado en el marco de una puerta, con el antebrazo apoyado en el marco y el codo doblado a 90 grados a la altura del hombro; dar un paso suave hacia adelante hasta sentir tension en el pecho, no en la parte delantera del hombro; tension suave, nunca dolor; si tira adelante del hombro, bajar el brazo. Contrarresta las horas sentado con los hombros hacia adelante",
+        "t": "Antebrazo apoyado en el marco con el codo a 90 grados y por debajo de la altura del hombro; dar un paso al frente hasta sentir estiramiento suave en el pecho; sin dolor en el frente del hombro",
         "e": [
-         "Forzar hasta que duela",
-         "Sentir el tiron adelante del hombro",
+         "Subir el codo por encima del hombro",
          "Arquear la lumbar",
-         "Encoger el hombro"
+         "Forzar hasta que duela"
         ],
-        "resp": "Respiracion lenta y profunda; exhalar al entrar en el estiramiento; no retener aire",
+        "resp": "Respiracion lenta; exhalar al profundizar el estiramiento",
         "isNew": true
        }
       ]
@@ -807,7 +804,7 @@
         "s": "3",
         "r": "50 s",
         "d": "30 s",
-        "t": "Sentado con las piernas estiradas al frente; espalda larga, sin redondearla; inclinarte desde la cadera contrayendo cuadriceps y flexores de cadera para llevar el pecho hacia las piernas; las manos solo acompanan, no tiran; quedarte en el rango donde la espalda sigue recta. Es lo mas parecido a la posicion del L-sit",
+        "t": "Sentado con las piernas estiradas al frente; espalda larga, sin redondearla; inclinarte desde la cadera contrayendo cuadriceps y flexores de cadera para llevar el pecho hacia las piernas; las manos solo acompanan, no tiran; quedarte en el rango donde la espalda sigue recta",
         "e": [
          "Rebotar",
          "Redondear la espalda para llegar mas lejos",
@@ -821,153 +818,139 @@
     ]
    },
    {
-    "title": "Dia 6 - Tecnico",
-    "sub": "Domingo - Rutina definitiva",
+    "title": "Rehab B - Sabado",
+    "sub": "Sabado - Rehab de hombro con carga (15 min)",
     "sections": [
      {
-      "lbl": "CALENTAMIENTO",
+      "lbl": "REHAB DE HOMBRO B",
       "exs": [
        {
-        "n": "Dead bug",
-        "s": "2",
-        "r": "6 por lado",
-        "d": "30 s",
-        "t": "Lumbar pegada al piso; movimiento lento y controlado",
-        "e": [
-         "Arquear lumbar",
-         "Mover rapido",
-         "Acortar recorrido"
-        ],
-        "resp": "Exhalar lentamente al extender brazo y pierna; inhalar al volver al centro; nunca retener aire"
-       },
-       {
-        "n": "Giros toracicos (cuadrupedia)",
-        "s": "1",
-        "r": "8 por lado",
-        "d": "30 s",
-        "t": "Apoyar mano en nuca; rotar desde T4; cadera quieta",
-        "e": [
-         "Rotar desde lumbar",
-         "Elevar cadera",
-         "Rango forzado"
-        ],
-        "resp": "Exhalar al rotar hacia arriba (apertura); inhalar al volver al centro"
-       },
-       {
-        "n": "Movilidad hombros",
-        "s": "1",
-        "r": "8",
-        "d": "30 s",
-        "t": "Amplitud maxima controlada; sin elevar trapecios",
-        "e": [
-         "Elevar hombros",
-         "Compensar con lumbar"
-        ],
-        "resp": "Respiracion lenta y profunda; exhalar en cada punto de mayor apertura o tension"
-       },
-       {
-        "n": "Colgado pasivo",
-        "s": "2",
-        "r": "20-30 s",
-        "d": "30 s",
-        "t": "Descomprimir y conectar antes del bloque de dominadas",
-        "e": [
-         "Hacer fuerza",
-         "Apnea sostenida"
-        ],
-        "resp": "Respiracion diafragmatica lenta y profunda; dejar que el pecho se expanda; no retener aire"
-       }
-      ]
-     },
-     {
-      "lbl": "BLOQUE PRINCIPAL",
-      "exs": [
-       {
-        "n": "Colgado activo",
+        "n": "Rotacion externa acostado de costado con botella (1-2 kg)",
         "s": "3",
-        "r": "30-40 s",
+        "r": "12-15 por lado",
         "d": "60 s",
-        "t": "Escapulas abajo y atras; codos ligeramente flexionados; sin encorvar",
+        "t": "Acostado sobre el lado sano, toalla enrollada entre codo y cuerpo, codo a 90 grados; botella de agua de 1-2 kg en la mano; subir en 1 segundo, pausa de 1 segundo arriba y bajar en 3 segundos. Cuando salgan 3 x 15 faciles con dolor 0-2, subir 0,5-1 kg. La cadena de 4 kg queda para mas adelante",
         "e": [
-         "Relajar escapulas",
-         "Encorvar hombros"
+         "Separar el codo del cuerpo",
+         "Girar el tronco",
+         "Usar impulso",
+         "Bajar rapido"
         ],
-        "resp": "Respiracion diafragmatica constante; no retener aire; exhalar al activar escapulas hacia abajo",
+        "resp": "Exhalar al subir la mano; inhalar al bajar controlado",
+        "isNew": true,
         "isProgress": true
        },
        {
-        "n": "Pullover KB en banco",
+        "n": "Elevacion en el plano escapular (lata llena)",
         "s": "3",
+        "r": "10-12 por lado",
+        "d": "60 s",
+        "t": "De pie, brazos a unos 30 grados hacia adelante (entre el frente y el costado), pulgar hacia arriba; botella de 0,5-1 kg; subir solo hasta la altura del hombro (o menos si pincha) y bajar en 3 segundos. Es el ejercicio que mas trabaja el supraespinoso: es el primero a cortar si molesta",
+        "e": [
+         "Subir por encima de la altura del hombro",
+         "Encoger el hombro hacia la oreja",
+         "Balancear el cuerpo",
+         "Dejar caer el brazo"
+        ],
+        "resp": "Exhalar al subir; inhalar al bajar controlado",
+        "isNew": true,
+        "isProgress": true
+       },
+       {
+        "n": "Push-up plus contra la pared",
+        "s": "2-3",
         "r": "12-15",
         "d": "60 s",
-        "t": "Acostado en banco; KB con ambas manos sobre el pecho; bajar lentamente por detras de la cabeza manteniendo codos ligeramente flexionados; volver con control activando el dorsal",
+        "t": "Manos en la pared a la altura del pecho, brazos estirados sin trabar el codo; separar los omoplatos empujando la pared y volver. Si el codo se traba con los brazos rectos, dejar los codos apenas flexionados",
         "e": [
-         "Bajar demasiado rapido",
-         "Abrir demasiado los codos",
-         "Perder tension del core",
-         "Usar impulso para subir"
+         "Trabar los codos",
+         "Hundir el pecho",
+         "Encoger los hombros",
+         "Arquear la lumbar"
         ],
-        "resp": "Inhalar al bajar la KB detras de la cabeza (expansion del pecho); exhalar al volver al punto de partida",
-        "isProgress": true
+        "resp": "Exhalar al empujar la pared; inhalar al volver",
+        "isNew": true
        },
        {
-        "n": "Dominadas supinas sin asistencia",
-        "s": "4",
-        "r": "5-8",
-        "d": "2 min",
-        "t": "Mismo agarre supino que el Dia 4; control total; sin banda",
-        "e": [
-         "Balanceo",
-         "Medio rango",
-         "Usar impulso"
-        ],
-        "resp": "Inhalar al bajar (brazos extendidos); exhalar fuerte al tirar hacia la barra",
-        "isProgress": true
-       },
-       {
-        "n": "Face pull con banda (anclada en barra)",
-        "s": "3",
+        "n": "Remo con banda suave (codos pegados)",
+        "s": "2",
         "r": "15",
-        "d": "60 s",
-        "t": "Anclar banda en barra a altura de cara; tirar hacia la cara; codos altos; retraccion escapular al final",
+        "d": "45 s",
+        "t": "Banda suave anclada a la altura del pecho; tirar llevando los codos hacia atras pegados al cuerpo; juntar suavemente los omoplatos sin subir los hombros; volver lento",
         "e": [
-         "Tirar hacia el cuello",
-         "Codos bajos",
-         "Usar impulso"
+         "Subir los hombros",
+         "Abrir los codos",
+         "Usar impulso del cuerpo"
         ],
-        "resp": "Inhalar antes de tirar; exhalar al llevar las manos hacia la cara abriendo codos",
-        "isProgress": true
+        "resp": "Exhalar al tirar; inhalar al volver controlado",
+        "isNew": true
+       },
+       {
+        "n": "Estiramiento de pectoral en marco de puerta",
+        "s": "2",
+        "r": "30 s por lado",
+        "d": "30 s",
+        "t": "Antebrazo apoyado en el marco con el codo a 90 grados y por debajo de la altura del hombro; dar un paso al frente hasta sentir estiramiento suave en el pecho; sin dolor en el frente del hombro",
+        "e": [
+         "Subir el codo por encima del hombro",
+         "Arquear la lumbar",
+         "Forzar hasta que duela"
+        ],
+        "resp": "Respiracion lenta; exhalar al profundizar el estiramiento",
+        "isNew": true
        }
       ]
-     },
+     }
+    ]
+   },
+   {
+    "title": "Rehab C - Domingo",
+    "sub": "Domingo - Rehab de hombro suave (5-8 min)",
+    "sections": [
      {
-      "lbl": "CORE",
+      "lbl": "REHAB DE HOMBRO C",
       "exs": [
        {
-        "n": "Rueda abdominal (rodillas)",
-        "s": "2",
-        "r": "10-12",
-        "d": "90 s",
-        "t": "Dia tecnico; volumen reducido; priorizar calidad",
+        "n": "Isometrico de rotacion externa contra el marco (suave)",
+        "s": "3-4",
+        "r": "30-45 s por lado",
+        "d": "1 min",
+        "t": "Codo pegado al cuerpo a 90 grados; dorso de la mano contra el marco; empujar hacia afuera sin que se mueva el brazo, a ~50% de fuerza. Al dia siguiente hay dominadas: nada de banda ni pesas hoy",
         "e": [
-         "Arquear lumbar",
-         "Salir muy lejos"
+         "Separar el codo del cuerpo",
+         "Empujar al maximo",
+         "Contener el aire"
         ],
-        "resp": "Exhalar al extender (rueda hacia adelante); inhalar al volver jalando el core",
-        "isProgress": true
+        "resp": "Respiracion lenta y continua; no retener aire",
+        "isNew": true
        },
        {
-        "n": "Hollow hold",
+        "n": "Retracciones escapulares sentado o de pie",
         "s": "2",
-        "r": "40-50 s",
-        "d": "60 s",
-        "t": "Cierre del dia; espalda baja pegada al piso",
+        "r": "10",
+        "d": "30 s",
+        "t": "Llevar los omoplatos hacia atras y abajo, como guardandolos en los bolsillos de atras; pausa de 3 segundos y soltar lento; hombros lejos de las orejas",
         "e": [
-         "Arquear lumbar",
-         "Separar piernas"
+         "Subir los hombros",
+         "Arquear la lumbar",
+         "Hacerlo rapido"
         ],
-        "resp": "Exhalar profundo vaciando el aire para hundir las costillas; respiracion corta y controlada manteniendo la tension",
-        "isProgress": true
+        "resp": "Exhalar al retraer; inhalar al soltar",
+        "isNew": true
+       },
+       {
+        "n": "Pendulo de Codman",
+        "s": "1",
+        "r": "30-45 s por lado",
+        "d": "30 s",
+        "t": "Inclinado hacia adelante apoyando la mano libre en una mesa; brazo colgando suelto y relajado; hacer circulos chicos moviendo el cuerpo, no el brazo. Sirve para soltar, no para fortalecer",
+        "e": [
+         "Hacer fuerza con el brazo",
+         "Circulos muy grandes",
+         "Encoger el hombro"
+        ],
+        "resp": "Respiracion lenta y relajada; no retener aire",
+        "isNew": true
        }
       ]
      }
